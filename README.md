@@ -100,4 +100,4 @@ file with project-specific guidelines.
 
 ---
 
-Happy hacking — open a PR or issue if you'd like help extending PhiX!
+Open a PR or issue if you'd like help extending PhiX!
